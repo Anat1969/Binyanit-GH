@@ -1,8 +1,8 @@
 import { createClient, type SupabaseClient } from "@supabase/supabase-js";
 
 // Publishable values only. Row level security protects every table.
-const URL = process.env.NEXT_PUBLIC_SUPABASE_URL || "https://ktqmwpbzcnzkhjskqisy.supabase.co";
-const KEY = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || "sb_publishable_IkreG7naPa1h-d4kGp1gpA_sLU4tg5q";
+const URL = process.env.NEXT_PUBLIC_SUPABASE_URL || "https://cbhexpybdggwzyakgagd.supabase.co";
+const KEY = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || "sb_publishable_1KSwG6rqTzBSHmI2RxX6Fw_EEcuKzk3";
 
 let client: SupabaseClient | null = null;
 
